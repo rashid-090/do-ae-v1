@@ -13,7 +13,7 @@ import { HiOutlinePlusSm } from "react-icons/hi";
 import { MdDesignServices } from "react-icons/md";
 import { BsArrowUpRight, BsArrowRight, BsArrowLeft } from "react-icons/bs";
 // Ensure these imports exist in your project
-import { AnimButton } from ".."; 
+import AnimButton from "../ui/home/animations/AnimateButton"; 
 import Image from "next/image";
 import { DoLogo } from "../../../public"; 
 
@@ -83,12 +83,7 @@ const CloseIcon = () => {
   );
 };
 
-// --- Reusable "Start Project" Button Component ---
-const StartProjectButton = ({ onClick, className = "" }) => (
-  <Link href="/contact" onClick={onClick}>
-    <AnimButton />
-  </Link>
-);
+
 
 // --- Data Configuration ---
 
@@ -329,7 +324,7 @@ const Header = () => {
 
           {/* Desktop Button */}
           <div className="hidden md:flex items-center gap-4 z-50">
-            <StartProjectButton />
+            <AnimButton text="Get in Touch" href="/contact" />
           </div>
 
           {/* Mobile Menu Toggle */}
@@ -514,7 +509,7 @@ const Header = () => {
 
               {/* Bottom Fixed Action Button */}
               <div className="p-6 border-t border-white/10 bg-[#050505] z-20 shrink-0">
-                <StartProjectButton onClick={() => setMobileMenuOpen(false)} className="w-full justify-between px-6 py-4" />
+                <AnimButton text="Get in Touch" href="/contact" className="w-full flex justify-between px-6 py-4" />
               </div>
             </motion.div>
           </>

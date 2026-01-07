@@ -49,6 +49,12 @@ const nextConfig = {
         port: "",     // Leaving blank means any port
         pathname: "/**", // Match all paths on the host
       },
+      {
+        protocol: "https",
+        hostname: "images.unsplash.com",
+        port: "",     // Leaving blank means any port
+        pathname: "/**", // Match all paths on the host
+      },
     ],
   },
   

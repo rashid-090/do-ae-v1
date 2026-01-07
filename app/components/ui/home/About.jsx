@@ -37,9 +37,9 @@ const About = () => {
 
   return (
     // Height determines the speed. Taller = Slower fill.
-    <div ref={container} className="h-[300vh] relative bg-black">
-      <div className="sticky top-0 h-screen flex items-center justify-center">
-        <p className="text-5xl leading-tight flex flex-wrap max-w-5xl px-10 font-medium">
+    <div ref={container} className="h-[150vh] xl:h-[300vh] relative bg-black">
+      <div className="sticky top-0 h-[80vh] xl:h-screen flex items-center justify-center">
+        <p className="text-2xl xl:text-5xl leading-tight flex flex-wrap max-w-5xl px-10 font-medium">
           {words.map((word, i) => {
             const step = 1 / words.length;
             const start = i * step;

@@ -90,7 +90,7 @@ export default function CaseStudies() {
       {/* The 'track' is 400vh tall. This creates the scroll space. 
          As you scroll down this invisible 400vh, the sticky container stays pinned.
       */}
-      <section ref={targetRef} className="relative h-[400vh] bg-black">
+      <section ref={targetRef} className="relative h-[400vh] bg-white">
         {/* Sticky Container */}
         <div className="sticky top-0 flex h-screen items-center overflow-hidden">
           {/* Moving Horizontal Div */}
@@ -100,17 +100,17 @@ export default function CaseStudies() {
             className="flex gap-10 pl-10 md:pl-20 pr-10 md:pr-20 items-center"
           >
             {/* Header / Intro Card */}
-            <div className="flex h-[70vh] w-[80vw] md:w-[30vw] flex-col justify-between py-4 shrink-0">
+            <div className="flex h-[50vh] md:h-[60vh] w-[80vw] md:w-[25vw] flex-col justify-between py-4 shrink-0">
               <div>
-                <TextReveal className="text-6xl font-medium text-white mb-8 leading-tight">
+                <TextReveal className="text-4xl font-medium text-black mb-5 leading-tight">
                   Our Works
                 </TextReveal>
-                <FadeAnim className="text-neutral-400 text-lg max-w-xs">
+                <FadeAnim className="text-neutral-600 text-lg max-w-xs">
                   We provide businesses with an expert team that guides them
                   through establishing online marketing strategy.
                 </FadeAnim>
               </div>
-              <div className="flex items-center gap-4 text-white">
+              <div className="flex items-center gap-4 text-black">
                 <span className="text-sm uppercase tracking-widest">
                   Scroll to explore
                 </span>
@@ -131,7 +131,7 @@ export default function CaseStudies() {
 
 const Card = ({ study }) => {
   return (
-    <div className="group relative h-[70vh] w-[80vw] md:w-[30vw] shrink-0 overflow-hidden bg-neutral-900 cursor-pointer border border-white/5">
+    <div className="group relative h-[50vh] md:h-[60vh] w-[80vw] md:w-[25vw] shrink-0 overflow-hidden bg-neutral-900 cursor-pointer shadow-2xs hover:shadow-2xl duration-200">
       {/* Background Image */}
       <div className="absolute inset-0 transition-transform duration-700 group-hover:scale-110">
         <Image
@@ -155,7 +155,7 @@ const Card = ({ study }) => {
         </div>
 
         <div>
-          <h3 className="text-3xl md:text-4xl font-semibold text-white mb-2 translate-y-4 transition-transform duration-500 group-hover:translate-y-0">
+          <h3 className="text-3xl font-medium text-white mb-2 translate-y-4 transition-transform duration-500 group-hover:translate-y-0">
             {study.title}
           </h3>
           <p className="text-neutral-300 opacity-0 transform translate-y-4 transition-all duration-500 group-hover:opacity-100 group-hover:translate-y-0">
